@@ -15,6 +15,3 @@ A collection of frontend, backend, and full-stack mini projects built during the
 | **Task 7** | Fetch API and Dynamic Content |
 | **Task 8** | Bootstrap UI Components |
 
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE). Feel free to fork and adapt!
